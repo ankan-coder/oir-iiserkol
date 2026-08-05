@@ -35,7 +35,7 @@ import DownloadsTab from '@/components/Tabs/DownloadsTab';
 import ContactTab from '@/components/Tabs/ContactTab';
 import AdminTab from '@/components/Tabs/AdminTab';
 
-const LOCAL_STORAGE_KEY = 'oir_iiser_kolkata_db_v2';
+const LOCAL_STORAGE_KEY = 'oir_iiser_kolkata_db_v3';
 
 export default function Page() {
   const [activeTab, setActiveTab] = React.useState<string>('home');
