@@ -125,7 +125,7 @@ export default function ContactTab({ onAddEnquiry }: ContactTabProps) {
                 <Mail className="w-5 h-5 text-brand-secondary flex-shrink-0" />
                 <div>
                   <strong className="text-slate-700 block font-bold mb-0.5">Official Emails:</strong>
-                  doiro@iiserkol.ac.in (Prof. Arindam Kundagrami)<br />
+                  doiro@iiserkol.ac.in (Prof. Debasish Koley)<br />
                   oir.admin@iiserkol.ac.in (General Administrative Enquiries)<br />
                   oir.mobility@iiserkol.ac.in (Student Mobility Desk)
                 </div>

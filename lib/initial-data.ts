@@ -2,7 +2,7 @@ import { WebsiteData } from './types';
 
 export const initialWebsiteData: WebsiteData = {
   deanMessage: {
-    name: "Prof. Arindam Kundagrami",
+    name: "Prof. Debasish Koley",
     designation: "Dean of International Relations & Professor of Physics",
     photo: "https://picsum.photos/seed/dean_arindam/300/400",
     welcomeText: "It is my great privilege to welcome you to the Office of International Relations (OIR) at the Indian Institute of Science Education and Research (IISER) Kolkata. At IISER Kolkata, we believe that science knows no national boundaries. Our mission is to integrate a global perspective into our high-caliber learning and research ecosystem, paving the way for revolutionary discoveries and trans-national academic development.",
@@ -84,7 +84,7 @@ export const initialWebsiteData: WebsiteData = {
   people: [
     {
       id: "p-1",
-      name: "Prof. Arindam Kundagrami",
+      name: "Prof. Debasish Koley",
       designation: "Dean, International Relations",
       email: "dean.ir@iiserkol.ac.in",
       phone: "+91-33-6634-0010",
