@@ -1,0 +1,6 @@
+{
+  "name": "Office of International Relations - IISER Kolkata",
+  "description": "Official portal of the Office of International Relations (OIR) at the Indian Institute of Science Education and Research (IISER) Kolkata. Facilitates international academic collaborations, student/faculty mobility, and global partnership opportunities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
